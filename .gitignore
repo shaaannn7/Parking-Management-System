@@ -1,0 +1,12 @@
+# Compiled binaries & build artifacts
+parking_app
+parking_gui
+test_runner
+*.o
+*.out
+
+# Runtime state & temp files
+parking_data.txt
+test_parking_state.txt
+.#*
+.~lock.*
